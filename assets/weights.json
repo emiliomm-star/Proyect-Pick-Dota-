@@ -1,12 +1,12 @@
 {
-  "intercept": -0.04517124410505957,
-  "matchup": -15.387810335366057,
+  "intercept": -0.004012282839806205,
+  "matchup": -4.538028081898758,
   "meta": 0,
-  "composition": 0.7623676505600292,
-  "timing": 0.05987915243978173,
-  "synergy": -0.37320552542810587,
-  "calibratedAt": "2026-11-23T19:10:05.040Z",
-  "samples": 383,
-  "trainAccuracy": 0.5483,
+  "composition": 0.763134221542487,
+  "timing": 0.17238760162689562,
+  "synergy": -0.28572800711818325,
+  "calibratedAt": "2026-11-30T20:08:38.594Z",
+  "samples": 379,
+  "trainAccuracy": 0.5066,
   "note": "Fit on pro matches. compEdge/timingEdge/synergyEdge are weak until heroAttributes covers the full roster."
 }
